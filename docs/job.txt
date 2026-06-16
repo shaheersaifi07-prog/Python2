@@ -1,0 +1,8 @@
+Job Title: Senior Python Developer
+Company: Payne, Roberts and Davis
+Location: Stewartbury, AA
+
+Requirements & Role:
+We are looking for a Senior Python Developer. The ideal candidate must have strong expertise in Python backend development. 
+Must be proficient in Object-Oriented Programming (OOP), writing clean code, and working with APIs. 
+Experience with AI tools, Prompt Engineering, and building automated pipelines is a huge plus.
